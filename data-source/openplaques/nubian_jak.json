@@ -1907,7 +1907,7 @@
     ],
     "organisations": [
       {
-        "name": "Southwark Council ",
+        "name": "Southwark Council",
         "uri": "https://openplaques.org/organisations/southwark_council.json"
       },
       {
@@ -3692,7 +3692,7 @@
         "uri": "https://openplaques.org/organisations/nubian_jak.json"
       },
       {
-        "name": "Southwark Council ",
+        "name": "Southwark Council",
         "uri": "https://openplaques.org/organisations/southwark_council.json"
       },
       {
@@ -4093,7 +4093,7 @@
     "people": [
       {
         "uri": "https://openplaques.org/people/27760.html",
-        "full_name": "Ald. Egbert Sylvester Carless OBE",
+        "full_name": "Ald. Councillor Egbert Sylvester Carless OBE",
         "primary_role_name": "Councillor"
       }
     ],
@@ -4108,9 +4108,9 @@
     "latitude": 51.51657,
     "longitude": -0.12676,
     "uri": "https://openplaques.org/plaques/59828",
-    "title": "Martin Luther King Jr.  blue plaque",
+    "title": "Martin Luther King Jr. blue plaque",
     "address": "235 Shaftesbury Avenue",
-    "subjects": "Martin Luther King Jr. ",
+    "subjects": "Martin Luther King Jr.",
     "colour_name": "blue",
     "machine_tag": "openplaques:id=59828",
     "geolocated?": true,
