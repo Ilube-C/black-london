@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.25-1",
+  "version": "2026.12.26-1",
   "counts": {
     "sites": 73,
     "events": 19,
@@ -20,6 +20,6 @@
     ],
     "zoom": 11
   },
-  "generated_at": "2026-12-25T12:42:50.480Z",
-  "hash": "sha256:5901b36d0d9931250bedd8dce2ea587662ae928a0c84060408513c88effb0d48"
+  "generated_at": "2026-12-26T11:59:37.760Z",
+  "hash": "sha256:6f93b75f147caff2160126b9e61fddd1a7ba9571fbd73eb489e86bbd6bd06caa"
 }
